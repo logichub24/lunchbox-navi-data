@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-30T01:26:15.040Z",
+  "today": "2026-12-30",
+  "status": "updated",
+  "reason": null,
+  "changed": true,
+  "counts": {
+    "total": 10,
+    "updated": 10,
+    "preserved": 0,
+    "excluded": 0,
+    "rejected": 0
+  },
+  "updatedIds": [
+    "hsd-mon",
+    "hsd-wed",
+    "hsd-fri",
+    "gs-dosirak",
+    "gs-kimbap",
+    "cu-baek",
+    "cu-triple",
+    "cu-sandwich",
+    "seven-11",
+    "emart-hanpan"
+  ],
+  "preservedIds": [],
+  "excludedIds": [],
+  "rejected": [],
+  "crawlError": null,
+  "sources": [
+    {
+      "id": "hsd-event-board",
+      "label": "한솥도시락 공식 이벤트 게시판",
+      "ok": true,
+      "eventsChecked": 36,
+      "detail": "진행 중인 매일할인 공지 없음 · 최근 2026-08-01~2026-08-31 (idx 1366)"
+    },
+    {
+      "id": "conv-subscription",
+      "label": "편의점 구독·타임세일 7건",
+      "ok": true,
+      "skipped": true,
+      "detail": "공개 웹에서 자동 확인 불가(앱 전용 안내) — 기존 값·확인일 보존, sourceNote만 기록"
+    }
+  ],
+  "autoUpdatedIds": [],
+  "autoPreservedIds": [
+    "hsd-mon",
+    "hsd-wed",
+    "hsd-fri",
+    "gs-dosirak",
+    "gs-kimbap",
+    "cu-baek",
+    "cu-triple",
+    "cu-sandwich",
+    "seven-11",
+    "emart-hanpan"
+  ],
+  "hsd": {
+    "ok": true,
+    "eventsChecked": 36,
+    "active": [],
+    "latestFinished": {
+      "idx": 1366,
+      "title": "[8/1~8/31 한솥 매일매일 할인] 8월 딱 한 달만! 요일별 할인",
+      "startDate": "2026-08-01",
+      "endDate": "2026-08-31",
+      "url": "https://www.hsd.co.kr/event/event_view/1366"
+    }
+  },
+  "magazine": null
+}
