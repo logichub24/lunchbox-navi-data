@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T01:26:15.040Z",
-  "today": "2026-12-30",
+  "generatedAt": "2027-01-01T01:49:15.996Z",
+  "today": "2027-01-01",
   "status": "updated",
   "reason": null,
   "changed": true,
@@ -33,7 +33,13 @@
       "label": "한솥도시락 공식 이벤트 게시판",
       "ok": true,
       "eventsChecked": 36,
-      "detail": "진행 중인 매일할인 공지 없음 · 최근 2026-08-01~2026-08-31 (idx 1366)"
+      "detail": "진행 중 매일할인: [1/1~2/5 한솥 매일할인] 새해부터 시작되는 한솥 매일할인! (2026-12-31~2027-02-05) · https://www.hsd.co.kr/event/event_view/1422"
+    },
+    {
+      "id": "hsd-magazine",
+      "label": "한솥도시락 공식 푸드매거진",
+      "ok": false,
+      "detail": "진행 중인 공지와 맞는 매거진 글 없음/가격 텍스트 미확인"
     },
     {
       "id": "conv-subscription",
@@ -59,7 +65,15 @@
   "hsd": {
     "ok": true,
     "eventsChecked": 36,
-    "active": [],
+    "active": [
+      {
+        "idx": 1422,
+        "title": "[1/1~2/5 한솥 매일할인] 새해부터 시작되는 한솥 매일할인!",
+        "startDate": "2026-12-31",
+        "endDate": "2027-02-05",
+        "url": "https://www.hsd.co.kr/event/event_view/1422"
+      }
+    ],
     "latestFinished": {
       "idx": 1366,
       "title": "[8/1~8/31 한솥 매일매일 할인] 8월 딱 한 달만! 요일별 할인",
@@ -68,5 +82,8 @@
       "url": "https://www.hsd.co.kr/event/event_view/1366"
     }
   },
-  "magazine": null
+  "magazine": {
+    "found": false,
+    "error": null
+  }
 }
